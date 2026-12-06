@@ -1,3 +1,4 @@
+/* comment airr resistance */
 function simulateProjectile(v0, angleDeg, g) {
   const rad = angleDeg * Math.PI / 180;
   const vx = v0 * Math.cos(rad);
