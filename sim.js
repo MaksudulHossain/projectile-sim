@@ -34,3 +34,5 @@ function simulate() {
   document.getElementById('out').textContent =
     `Range: ${r.range.toFixed(2)} m\nMax height: ${r.maxHeight.toFixed(2)} m\nFlight time: ${r.flightTime.toFixed(2)} s`;
 }
+
+if (typeof module !== 'undefined') module.exports = { simulateProjectile };
