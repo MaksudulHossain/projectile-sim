@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Projectile Sim</title></head>
+<body>
+  <h1>2D Projectile Motion</h1>
+  <label>Velocity (m/s): <input id="v" type="number" value="20"></label><br>
+  <label>Angle (deg): <input id="a" type="number" value="45"></label><br>
+  <label>Gravity (m/s²): <input id="g" type="number" value="9.81"></label><br>
+  <button onclick="simulate()">Simulate</button>
+  <canvas id="c" width="600" height="300"></canvas>
+  <pre id="out"></pre>
+  <script src="sim.js"></script>
+</body>
+</html>
